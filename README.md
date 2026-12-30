@@ -58,73 +58,6 @@
 
 </div>
 
----
-
-## 🌟 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 Hospital Bed Allocation (RL)</h3>
-      <p>Custom <b>Double DQN</b> agent in PyTorch that optimizes bed allocation in simulation, deployed behind a Next.js dashboard to raise utilization and cut patient wait times.</p>
-      <p><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></p>
-      <a href="https://github.com/SanjanaFernando">GitHub</a> • <a href="#">Live Demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📑 BidPilot – AI Tender Platform</h3>
-      <p><b>LangGraph multi-agent RAG</b> workflow automating RFP parsing, semantic retrieval, and compliance-checked bid generation, with an end-to-end Next.js dashboard.</p>
-      <p><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /></p>
-      <a href="https://github.com/SanjanaFernando">GitHub</a> • <a href="#">Live Demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖐️ AI Hand Gesture Virtual Mouse</h3>
-      <p>Real-time computer vision system: MediaPipe + OpenCV track hand landmarks and a PyTorch network classifies gestures for hands-free system control.</p>
-      <p><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" /></p>
-      <a href="https://github.com/SanjanaFernando">GitHub</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💬 BookTalk – AI Chat App</h3>
-      <p>Responsive Next.js chat app that streams LLM responses from a Groq-hosted Llama model using the Vercel AI SDK.</p>
-      <p><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" /></p>
-      <a href="https://github.com/SanjanaFernando">GitHub</a>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>📂 More projects</b></summary>
-<br/>
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🔐 **Secure File Drop** | File transfer app with authentication and access controls | Full-stack, Cryptography |
-| ♟️ **E-Chess** | Real-time chess tournament platform | Full-stack, Real-time |
-| 💪 **Fitness Tracking App** | Meal planning and workout tracking | Flutter, Dart, Firebase |
-
-</details>
-
----
-
-## 💼 Experience
-
-```mermaid
-timeline
-    title Career Journey
-    2021 : Bank Trainee : Peoples Bank
-    2025 : Software Engineering Intern : BotCalm (Pvt) Ltd.
-    2026 : BSc Computer Engineering : University of Ruhuna
-         : Web Developer : W3icon (Pvt) Ltd.
-```
-
-| Role | Company | Period |
-|---|---|---|
-| 🧑‍💻 Web Developer | W3icon (Pvt) Ltd. | Sep 2026 – Present |
-| 🚀 Software Engineering Intern | BotCalm (Pvt) Ltd. | May 2025 – Feb 2026 |
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -139,18 +72,6 @@ timeline
 <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" />
 <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" />
 
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SanjanaFernando/SanjanaFernando/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SanjanaFernando/SanjanaFernando/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/SanjanaFernando/SanjanaFernando/output/github-snake.svg" />
-  </picture>
 </div>
 
 ---
